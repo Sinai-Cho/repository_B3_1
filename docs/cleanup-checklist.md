@@ -51,7 +51,7 @@
 
 **증빙 자료**
 
-![EC2 인스턴스 종료](../images/20_01_ec2_terminated.webp)
+![EC2 인스턴스 종료](../images/20_01_ec2_terminated.png)
 
 ### 4-2. EBS 볼륨 삭제 확인
 
@@ -62,7 +62,7 @@ EC2의 Delete on termination 설정이 활성화되어 있어 인스턴스 종�
 
 **증빙 자료**
 
-![EBS 볼륨 삭제 확인](../images/20_02_ebs_deleted.webp)
+![EBS 볼륨 삭제 확인](../images/20_02_ebs_deleted.png)
 
 ### 4-3. Security Group 삭제
 
@@ -73,7 +73,7 @@ EC2 인스턴스를 종료한 후 프로젝트에서 사용한 보안 그룹을 
 
 **증빙 자료**
 
-![Security Group 삭제](../images/20_03_security_group_deleted.webp)
+![Security Group 삭제](../images/20_03_security_group_deleted.png)
 
 ### 4-4. Route Table 삭제
 
@@ -86,7 +86,7 @@ Subnet과 사용자 정의 Route Table의 연결을 해제한 후 Route Table을
 
 **증빙 자료**
 
-![Route Table 삭제](../images/20_04_02_route_table_deleted.webp)
+![Route Table 삭제](../images/20_04_02_route_table_deleted.png)
 
 ### 4-5. Subnet 삭제
 
@@ -102,7 +102,7 @@ Subnet과 사용자 정의 Route Table의 연결을 해제한 후 Route Table을
 
 **증빙 자료**
 
-![Subnet 삭제](../images/20_05_subnet_deleted.webp)
+![Subnet 삭제](../images/20_05_subnet_deleted.png)
 
 ### 4-6. Internet Gateway 연결 해제 및 삭제
 
@@ -114,9 +114,9 @@ Internet Gateway는 VPC에 연결된 상태에서 바로 삭제할 수 없으므
 
 **증빙 자료**
 
-![Internet Gateway 연결 해제](../images/20_06_01_igw_detached.webp)
+![Internet Gateway 연결 해제](../images/20_06_01_igw_detached.png)
 
-![Internet Gateway 삭제](../images/20_06_02_igw_deleted.webp)
+![Internet Gateway 삭제](../images/20_06_02_igw_deleted.png)
 
 ### 4-7. VPC 삭제
 
@@ -136,9 +136,8 @@ VPC 생성 시 자동으로 생성된 기본 Route Table, Security Group, Networ
 
 **증빙 자료**
 
-![VPC 삭제 대상 확인](../images/20_07_01_vpc_delete_review.webp)
-
-![VPC 삭제 완료](../images/20_07_02_vpc_deleted.webp)
+![VPC 삭제 대상 확인](../images/20_07_01_vpc_delete_review.png)
+![VPC 삭제 대상 확인](../images/20_07_01_vpc_delete_review_2.png)
 
 ### 4-8. AWS Key Pair 삭제
 
@@ -149,7 +148,7 @@ EC2 SSH 접속에 사용했던 AWS Key Pair를 삭제하였다.
 
 **증빙 자료**
 
-![AWS Key Pair 삭제](../images/20_08_01_key_pair_deleted.webp)
+![AWS Key Pair 삭제](../images/20_08_01_key_pair_deleted.png)
 
 ### 4-9. 로컬 SSH 개인 키 삭제
 
@@ -184,7 +183,7 @@ False
 
 **증빙 자료**
 
-![로컬 SSH 개인 키 삭제](../images/20_08_02_local_private_key_deleted.webp)
+![로컬 SSH 개인 키 삭제](../images/20_08_02_local_private_key_deleted.png)
 
 ## 5. 잔여 리소스 확인
 
@@ -213,11 +212,11 @@ IAM 계정에서는 로드 밸런서 및 Auto Scaling 그룹의 조회 권한이
 
 **IAM 계정 확인 결과**
 
-![IAM 계정 EC2 잔여 리소스 확인](../images/20_09_01_ec2_remaining_resources.webp)
+![IAM 계정 EC2 잔여 리소스 확인](../images/20_09_01_ec2_remaining_resources.png)
 
 **Root 계정 확인 결과**
 
-![Root 계정 EC2 잔여 리소스 확인](../images/20_11_01_root_ec2_remaining_resources.webp)
+![Root 계정 EC2 잔여 리소스 확인](../images/20_11_01_root_ec2_remaining_resources.png)
 
 ### 5-2. VPC 관련 리소스
 
@@ -233,7 +232,8 @@ IAM 계정에서는 로드 밸런서 및 Auto Scaling 그룹의 조회 권한이
 
 **증빙 자료**
 
-![VPC 잔여 리소스 확인](../images/20_09_02_vpc_remaining_resources.webp)
+![VPC 잔여 리소스 확인](../images/20_09_02_vpc_remaining_resources_1.png)
+![VPC 잔여 리소스 확인](../images/20_09_02_vpc_remaining_resources_2.png)
 
 ### 5-3. RDS 관련 리소스
 
@@ -242,7 +242,7 @@ IAM 계정에서는 로드 밸런서 및 Auto Scaling 그룹의 조회 권한이
 
 **증빙 자료**
 
-![RDS 잔여 리소스 확인](../images/20_11_02_root_rds_remaining_resources.webp)
+![RDS 잔여 리소스 확인](../images/20_11_02_root_rds_remaining_resources.png)
 
 ## 6. 비용 및 결제 내역 확인
 
@@ -265,7 +265,7 @@ IAM 계정에는 프로젝트 수행에 필요한 EC2 및 VPC 관련 권한을 �
 
 **증빙 자료**
 
-![AWS 예상 청구 금액](../images/20_10_01_billing_summary.webp)
+![AWS 예상 청구 금액](../images/20_10_01_billing_summary.png)
 
 ### 6-3. 서비스별 비용 확인
 
@@ -289,7 +289,7 @@ API 요청 기록은 실제 리소스 생성 여부와 구분하여 판단해야
 
 **증빙 자료**
 
-![서비스별 비용 확인](../images/20_10_02_billing_service_details.webp)
+![서비스별 비용 확인](../images/20_10_02_billing_service_details.png)
 
 ### 6-4. 무료 크레딧 확인
 
@@ -312,7 +312,7 @@ AWS 비용 및 크레딧 정보는 실시간으로 반영되지 않을 수 있�
 
 **증빙 자료**
 
-![AWS 무료 크레딧 확인](../images/20_10_03_credit_balance.webp)
+![AWS 무료 크레딧 확인](../images/20_10_03_credit_balance.png)
 
 ## 7. 삭제하지 않은 리소스 및 설정
 

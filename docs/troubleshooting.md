@@ -130,9 +130,9 @@ IAM 사용자의 EC2 생성 화면에서 Security Group을 다시 선택한 결�
 
 ### 2-7. 증빙 자료
 
-- `evidence/14_04_01_ec2_security_group_error.webp`
-- `evidence/14_04_02_iam_policy_updated.webp`
-- `evidence/14_04_03_ec2_security_group_resolved.webp`
+![보안 그룹 에러](../images/14_04_01_ec2_security_group_error.png)
+![정책 수정](../images/14_04_02_iam_policy_updated.png)
+![수정 결과](../images/14_04_03_ec2_security_group_resolved.png)
 
 ---
 
@@ -147,6 +147,7 @@ Warning: Permanently added '3.38.107.210' (ED25519) to the list of known hosts.
 
 ssh_dispatch_run_fatal: Connection to 3.38.107.210 port 22: Connection aborted
 ```
+![ssh 에러](../images/15_03_01_ssh_connection_error.png)
 
 ### 3-2. 원인 가설
 
@@ -181,6 +182,7 @@ Welcome to Ubuntu 24.04.5 LTS
 
 ubuntu@ip-10-0-1-18:~$
 ```
+![ssh 성공](../images/15_03_02_ssh_connection_success.png)
 
 이후 Ubuntu 명령어 실행, 외부 인터넷 통신, Nginx 설치 및 SCP 파일 전송까지 정상적으로 수행하였다.
 
