@@ -264,6 +264,8 @@ HTTPS 적용, EBS 암호화, 아웃바운드 세부 제한 및 IAM 개별 리소
 | Tenancy | Default |
 
 기존 Default VPC와 분리된 프로젝트 전용 VPC를 생성하였다.
+![vpc 생성](images/08_02_vpc_created_1.png)
+![vpc 생성](images/08_02_vpc_created_2.png)
 
 ### 5-2. Public Subnet 생성
 
@@ -277,6 +279,8 @@ HTTPS 적용, EBS 암호화, 아웃바운드 세부 제한 및 IAM 개별 리소
 | 사용 가능한 IPv4 주소 | 251개 |
 
 AWS에서 예약하는 5개의 IP 주소를 제외하면 251개의 IP 주소를 리소스에 할당할 수 있다.
+![subnet 생성](images/09_01_subnet_created.png)
+
 
 ### 5-3. Internet Gateway 생성 및 연결
 
@@ -295,7 +299,8 @@ AWS에서 예약하는 5개의 IP 주소를 제외하면 251개의 IP 주소를 
 
 ![Route Table 설정](images/11_02_route_table_configured.png)
 
-![Route Table과 Subnet 연결](images/11_03_route_table_subnet_associated.png)
+![Route Table과 Subnet 연결](images/11_03_route_table_subnet_associated_01.png)
+![Route Table과 Subnet 연결](images/11_03_route_table_subnet_associated_02.png)
 
 #### 최장 접두사 일치(Longest Prefix Match)
 
@@ -413,13 +418,20 @@ Nginx가 정상적으로 실행되고 있음을 확인하였다.
 
 ### 7-3. 포트 및 프로세스 확인
 
+다음 명령어를 실행하여 웹 서버의 포트 및 프로세스 상태를 확인하였다.
+
 ```bash
 sudo ss -ltnp
 ```
 
-Nginx가 TCP 80번 포트에서 LISTEN 상태이며, SSH 서비스가 TCP 22번 포트에서 LISTEN 상태임을 확인하였다.
+- `-l`: LISTEN 상태의 소켓 표시
+- `-t`: TCP 통신 표시
+- `-n`: IP 주소와 포트 번호를 숫자로 표시
+- `-p`: 해당 소켓을 사용하는 프로세스 표시
 
-![Nginx 포트 확인](images/17_02_nginx_port_listen.png)
+Nginx가 TCP 80번 포트에서 LISTEN 상태임을 확인하였다.
+
+해당 명령어의 실행 결과는 별도의 이미지로 저장하지 않았다. 웹 서버의 정상 작동 여부는 Nginx 서비스 실행 상태, HTTP 200 OK 응답 및 외부 브라우저 접속 결과를 통해 추가로 검증하였다.
 
 ### 7-4. 서버 내부 HTTP 통신 검증
 
